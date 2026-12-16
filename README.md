@@ -1,6 +1,6 @@
- SAKETRAM R</H3>
- 212223230181.</H3>
- EX. NO.4</H3>
+<H3> SAKETRAM R</H3>
+<H3> 212223230181.</H3>
+<H3>EX. NO.4</H3>
 <H1 ALIGN =CENTER> Implementation of Hidden Markov Model</H1>
 
 ## Aim: 
